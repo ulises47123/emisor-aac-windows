@@ -1,0 +1,25 @@
+# dependencias (se bajan con herramientas\obtener_dependencias.ps1)
+terceros/
+
+# compilados
+*.exe
+*.o
+*.a
+compilar/obj/
+compilar/obj-fdk/
+compilar/firmware/
+dist/
+salida/
+
+# datos y registros de pruebas (las .tlv tienen claves de vinculación: nunca subirlas)
+*.tlv
+*.pklg
+*.log
+salida_anterior.txt
+parar.txt
+respaldo/
+pruebas/*.wav
+pruebas/*.loas
+
+# copias locales de instaladores de terceros
+herramientas/vbcable/

@@ -1,0 +1,23 @@
+﻿EMISOR AAC - antes de instalar
+
+Este programa manda el sonido de Windows a tus auriculares Bluetooth en AAC
+(o en SBC si no tienen AAC). Para eso maneja directamente el adaptador Bluetooth.
+
+Tené en cuenta:
+
+1. Solo se probó con el Bluetooth Realtek RTL8821C (USB 0BDA:C821).
+
+2. En "modo AAC" Windows no ve el Bluetooth: el mouse, el teclado u otros
+   aparatos Bluetooth no andan mientras tanto. Con un botón volvés al
+   Bluetooth de Windows cuando quieras. Desinstalar el programa también
+   lo devuelve.
+
+3. La primera vez hay que:
+   - instalar VB-CABLE (salida de sonido virtual de VB-Audio, gratis);
+     el programa la baja de su página oficial y la instala;
+   - cambiar el controlador del Bluetooth a WinUSB con Zadig (2 minutos).
+   La guía de uso explica cada paso.
+
+4. Es un proyecto personal, sin fines comerciales. Usa BTstack (BlueKitchen),
+   que solo permite el uso no comercial, y el códec fdk-aac (Fraunhofer).
+   Ver TERCEROS.txt.
